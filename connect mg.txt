@@ -1,0 +1,2 @@
+bFHxkVBfwxlVSX4d
+mongodb+srv://yn:bFHxkVBfwxlVSX4d@yt-backend.znjucnj.mongodb.net/
